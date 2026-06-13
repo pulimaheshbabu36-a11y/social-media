@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Social Media App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="profile-card">
+
+    <h2>User Profile</h2>
+
+    <img src="pho.jpeg" width="120">
+
+    <h3 id="profileName">Keerthi Mandava</h3>
+
+    <p id="profileEmail">
+        Email: keerthi@gmail.com
+    </p>
+
+    <p id="profileEducation">
+        Education: B.Tech
+    </p>
+
+    <p id="followersCount">
+        Followers: 0
+    </p>
+
+    <p id="followingCount">
+        Following: 0
+    </p>
+
+    <input id="searchUser" placeholder="Search User">
+
+    <button onclick="searchUser()">
+        Search
+    </button>
+
+    <button onclick="followUser()">
+        Follow
+    </button>
+
+</div>
+
+    <div class="post-section">
+
+        <h2>Create Post</h2>
+
+        <textarea
+        id="content"
+        placeholder="What's on your mind?">
+        </textarea>
+
+        <button onclick="createPost()">
+        Post
+        </button>
+
+    </div>
+
+    <div id="posts">
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
